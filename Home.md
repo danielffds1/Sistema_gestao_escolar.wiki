@@ -5,6 +5,9 @@ Para configurar o Backend:
 - [Executar o web app](Executar-webapp-Backend)
 
 ---
+Para rodar o Backend e o Frontend
+- [Executar web app completo](Executar-web-app-completo)
+---
 ## TODO
 Para configurar o Frontend:
 - [Configuração inicial](Instalação-e-configuração-inicial-do-Frontend)

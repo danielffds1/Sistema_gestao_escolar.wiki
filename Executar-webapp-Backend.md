@@ -7,19 +7,19 @@ cd backend
 ```
 docker build -t backend:latest .
 ```
-- Inicie um novo container, com nome _django-backend_ na porta 8007, a partir da imagem criada anteriormente. O container é automaticamente deletado depois da execução ser finalizada. A aplicação estará disponível no endereço local `127.0.0.1:8007`:
+- Inicie um novo container, com nome _teste_software-backend_ na porta 8007, a partir da imagem criada anteriormente. O container é automaticamente deletado depois da execução ser finalizada. A aplicação estará disponível no endereço local `127.0.0.1:8007`:
 ```
-docker run --rm -d --name django-backend -p 8007:8000 backend:latest
+docker run --rm -d --name teste_software-backend -p 8007:8000 backend:latest
 ```
 - Se o container já foi criado:
 ```
-docker start django-backend
+docker start teste_software-backend
 ```
 - Para parar o container:
 ```
-docker stop django-backend
+docker stop teste_software-backend
 ```
 - Para remover o container:
 ```
-docker rm django-backend
+docker rm teste_software-backend
 ```
